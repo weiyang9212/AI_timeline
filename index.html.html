@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI的十年演进（2020–2030） | The Decade of AI Evolution</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #0a0f1f, #02050c);
+      color: #e0e0e0;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: linear-gradient(to bottom, rgba(20,30,60,0.8), transparent);
+    }
+
+    h1 {
+      font-size: 2.8em;
+      color: #00aaff;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.2em;
+      color: #a0a0a0;
+      margin: 0;
+    }
+
+    /* === 时间线样式 === */
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 20px 0;
+    }
+
+    /* 中间竖线 */
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 4px;
+      background: linear-gradient(#00aaff, #8b5cf6);
+      transform: translateX(-50%);
+      z-index: 0; /* 在格子后面 */
+      border-radius: 2px;
+    }
+
+    .container {
+      position: relative;
+      width: 50%;
+      padding: 20px 40px;
+      box-sizing: border-box;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .container.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .left {
+      left: 0;
+      padding-right: 60px;
+    }
+
+    .right {
+      left: 50%;
+      padding-left: 60px;
+    }
+
+    .content {
+      position: relative;
+      background: rgba(20, 30, 60, 0.7);
+      border: 1px solid rgba(0, 170, 255, 0.3);
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 170, 255, 0.2);
+      backdrop-filter: blur(5px);
+      padding: 20px 25px;
+      z-index: 1;
+    }
+
+    .container::before {
+      content: '';
+      position: absolute;
+      top: 25px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #00aaff;
+      border: 3px solid #0a0f1f;
+      z-index: 2;
+    }
+
+    .left::before {
+      right: -9px;
+    }
+
+    .right::before {
+      left: -9px;
+    }
+
+    .content h3 {
+      color: #00aaff;
+      margin-top: 0;
+    }
+
+    .content p {
+      margin: 6px 0;
+      line-height: 1.6;
+    }
+
+    /* === 趋势区 === */
+    .trends {
+      max-width: 950px;
+      margin: 200px auto 80px;
+      padding: 40px 30px;
+      background: rgba(15, 20, 40, 0.85);
+      border: 1px solid rgba(0, 170, 255, 0.3);
+      border-radius: 16px;
+      box-shadow: 0 0 18px rgba(0, 170, 255, 0.15);
+      text-align: center;
+    }
+
+    .trends h2 {
+      color: #00aaff;
+      font-size: 2em;
+      margin-bottom: 25px;
+    }
+
+    .trend-item {
+      margin: 25px 0;
+      text-align: left;
+    }
+
+    .trend-item h3 {
+      color: #8b5cf6;
+      margin-bottom: 5px;
+    }
+
+    .trend-item p {
+      color: #ccc;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #aaa;
+      font-size: 0.9em;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      background: rgba(10,15,30,0.8);
+      margin-top: 60px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .timeline::before {
+        left: 20px;
+      }
+      .container {
+        width: 100%;
+        padding-left: 50px;
+        padding-right: 25px;
+      }
+      .left, .right {
+        left: 0;
+        padding: 20px 20px 20px 60px;
+      }
+      .container::before {
+        left: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI的十年演进（2020–2030）</h1>
+    <h2>The Decade of AI Evolution</h2>
+    <p style="margin-top:10px;color:#888;">从语音助手到通用人工智能，AI如何改变世界。<br>From voice assistants to AGI — How AI reshapes our world.</p>
+  </header>
+
+  <section class="timeline">
+    <div class="container left"><div class="content"><h3>2020</h3><p>AI在医疗、防疫、自动驾驶中快速普及。GPT-3发布，开启大型语言模型时代。</p><p><i>AI expands in healthcare, pandemic control, and autonomous driving. GPT-3 marks the dawn of large language models.</i></p></div></div>
+    <div class="container right"><div class="content"><h3>2021</h3><p>图像生成AI（如 DALL·E）崭露头角，AI创作进入大众视野。</p><p><i>Image-generation AIs like DALL·E emerge, bringing AI creativity to the public eye.</i></p></div></div>
+    <div class="container left"><div class="content"><h3>2022</h3><p>ChatGPT爆红，引发全球AI热潮。AI成为企业与个人的核心工具。</p><p><i>ChatGPT goes viral, sparking a global AI boom and transforming productivity.</i></p></div></div>
+    <div class="container right"><div class="content"><h3>2023</h3><p>多模态AI兴起，能理解文字、图像、声音。AI开始辅助代码与视频创作。</p><p><i>Multimodal AI emerges — understanding text, images, and sound, aiding in code and video creation.</i></p></div></div>
+    <div class="container left"><div class="content"><h3>2024</h3><p>AI全面融入生产力工具，AI伦理与安全成为焦点。</p><p><i>AI integrates into productivity tools; ethics and safety take the spotlight.</i></p></div></div>
+    <div class="container right"><div class="content"><h3>2025</h3><p>个性化AI助手普及，AI与人类共创内容成为新常态。</p><p><i>Personal AI assistants become common; co-creation with AI becomes mainstream.</i></p></div></div>
+    <div class="container left"><div class="content"><h3>2026</h3><p>AI在教育、医疗、城市规划中深度参与决策。</p><p><i>AI takes a major role in decision-making for education, healthcare, and city planning.</i></p></div></div>
+    <div class="container right"><div class="content"><h3>2027</h3><p>多国制定AI监管法规，AI行业趋于成熟。</p><p><i>Global AI regulations emerge, marking a new stage of maturity for the industry.</i></p></div></div>
+    <div class="container left"><div class="content"><h3>2028</h3><p>半自动AI企业系统普及，人类监督AI完成多数任务。</p><p><i>Semi-autonomous AI systems dominate enterprises, with humans overseeing operations.</i></p></div></div>
+    <div class="container right"><div class="content"><h3>2029</h3><p>通用人工智能（AGI）原型出现，具备跨领域学习与推理能力。</p><p><i>Early AGI prototypes emerge — capable of cross-domain learning and reasoning.</i></p></div></div>
+    <div class="container left"><div class="content"><h3>2030</h3><p>人机共生时代开启，AI成为生活与决策的核心伙伴。</p><p><i>The era of human–AI symbiosis begins; AI becomes a true partner in life and decision-making.</i></p></div></div>
+  </section>
+
+  <section class="trends">
+    <h2>AI科技发展趋势与未来展望<br><span style="font-size:0.8em;color:#aaa;">AI Trends & Future Outlook</span></h2>
+    <div class="trend-item"><h3>1. 自主智能系统 Autonomous Intelligence</h3><p>未来的AI将具备自主学习与适应环境的能力，从固定任务走向动态决策。</p><p><i>AI will evolve toward self-learning systems capable of adapting to changing environments.</i></p></div>
+    <div class="trend-item"><h3>2. 多模态融合 Multimodal Integration</h3><p>AI将能同时理解文字、图像、语音与动作，实现真正的感知融合。</p><p><i>Future AIs will process text, visuals, and audio seamlessly — enabling holistic perception.</i></p></div>
+    <div class="trend-item"><h3>3. AI伦理与安全 Ethics & Safety</h3><p>确保AI的决策公平、安全与可控将成为行业核心议题。</p><p><i>Ethical and safe AI development will become central to all global innovation efforts.</i></p></div>
+    <div class="trend-item"><h3>4. 通用人工智能 AGI</h3><p>AI将从专用模型迈向具备通用推理与创造力的AGI，推动社会全面变革。</p><p><i>AGI will bring reasoning and creativity across domains, transforming industries and society.</i></p></div>
+    <div class="trend-item"><h3>5. 人机协作新纪元 Human–AI Collaboration</h3><p>未来的AI不是取代人类，而是成为人类创造与决策的伙伴。</p><p><i>AI will become a trusted partner in creativity, decision-making, and innovation.</i></p></div>
+  </section>
+
+  <footer>
+    “AI的发展不是取代人类，而是增强人类的智慧。”<br>
+    <i>AI’s evolution is not to replace humans, but to amplify human intelligence.</i>
+  </footer>
+
+  <script>
+    // 滚动动画
+    const items = document.querySelectorAll('.container');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    items.forEach(i => observer.observe(i));
+  </script>
+</body>
+</html>
